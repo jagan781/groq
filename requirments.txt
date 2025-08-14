@@ -1,0 +1,10 @@
+streamlit
+python-dotnev
+Langchain
+Langchain-groq
+Langchain-community
+Langchain-text-splitters
+Langchain-huggingface
+Taiss-cpu
+pypdf
+sentence-transformers
